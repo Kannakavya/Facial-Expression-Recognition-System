@@ -1,7 +1,33 @@
-tfenv/
-myvenv/
-emotionenv/
+
+# Python cache
 __pycache__/
-Project_Backup/
+*.py[cod]
+
+# Virtual environments
+emotionenv/
+tfenv/
+myenv/
+.venv/
+venv/
+
+# Dataset - do not upload the full dataset
 emotion_dataset/
-*.keras
+
+# Backup folder
+Project_Backup/
+
+# Generated prediction history and reports
+emotion_history.csv
+live_emotion_monitor.csv
+*.xlsx
+*.pdf
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and environment settings
+.env
+*.pem
