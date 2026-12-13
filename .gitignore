@@ -1,0 +1,7 @@
+tfenv/
+myvenv/
+emotionenv/
+__pycache__/
+Project_Backup/
+emotion_dataset/
+*.keras

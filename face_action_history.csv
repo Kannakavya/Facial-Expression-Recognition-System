@@ -1,0 +1,102 @@
+Date and Time,Face Status,Eye Status,Blink Count,Mouth Status,Smile Status,Head Movement
+2026-12-13 11:44:34,No Face,Not Detected,0,Not Detected,Not Detected,Not Detected
+2026-12-13 11:44:34,Face Detected,Eyes Open,0,Mouth Closed,No Smile,Up
+2026-12-13 11:44:36,Face Detected,Eyes Open,0,Mouth Open,No Smile,Up
+2026-12-13 11:44:38,Face Detected,Eyes Closed,1,Mouth Open,No Smile,Up
+2026-12-13 11:44:40,Face Detected,Eyes Open,1,Mouth Open,No Smile,Up
+2026-12-13 11:44:42,Face Detected,Eyes Open,1,Mouth Closed,No Smile,Up
+2026-12-13 11:44:44,Face Detected,Eyes Open,1,Mouth Open,No Smile,Up
+2026-12-13 11:44:44,Face Detected,Eyes Closed,2,Mouth Open,No Smile,Up
+2026-12-13 11:44:45,Face Detected,Eyes Open,2,Mouth Open,No Smile,Up
+2026-12-13 11:44:45,Face Detected,Eyes Closed,3,Mouth Open,No Smile,Up
+2026-12-13 11:44:45,Face Detected,Eyes Open,3,Mouth Open,No Smile,Up
+2026-12-13 11:44:45,Face Detected,Eyes Closed,4,Mouth Open,No Smile,Up
+2026-12-13 11:44:46,Face Detected,Eyes Open,4,Mouth Open,No Smile,Up
+2026-12-13 11:44:46,Face Detected,Eyes Closed,5,Mouth Open,No Smile,Up
+2026-12-13 11:44:46,Face Detected,Eyes Open,5,Mouth Open,No Smile,Up
+2026-12-13 11:44:46,Face Detected,Eyes Open,5,Mouth Closed,No Smile,Up
+2026-12-13 11:44:48,Face Detected,Eyes Open,5,Mouth Open,No Smile,Up
+2026-12-13 11:46:01,No Face,Not Detected,0,Not Detected,Not Detected,Not Detected
+2026-12-13 11:46:01,Face Detected,Eyes Open,0,Mouth Closed,No Smile,Up
+2026-12-13 11:46:02,Face Detected,Eyes Closed,1,Mouth Closed,No Smile,Up
+2026-12-13 11:46:02,Face Detected,Eyes Open,1,Mouth Closed,No Smile,Up
+2026-12-13 11:46:03,Face Detected,Eyes Open,1,Mouth Open,No Smile,Up
+2026-12-13 11:46:08,Face Detected,Eyes Open,1,Mouth Closed,No Smile,Up
+2026-12-13 11:46:08,Face Detected,Eyes Open,1,Mouth Open,No Smile,Up
+2026-12-13 11:46:09,Face Detected,Eyes Closed,2,Mouth Open,No Smile,Up
+2026-12-13 11:46:10,Face Detected,Eyes Open,2,Mouth Open,No Smile,Up
+2026-12-13 11:46:10,Face Detected,Eyes Closed,3,Mouth Open,No Smile,Up
+2026-12-13 11:46:10,Face Detected,Eyes Open,3,Mouth Open,No Smile,Up
+2026-12-13 11:46:10,Face Detected,Eyes Closed,4,Mouth Open,No Smile,Up
+2026-12-13 11:46:10,Face Detected,Eyes Open,4,Mouth Open,No Smile,Up
+2026-12-13 11:46:11,Face Detected,Eyes Closed,5,Mouth Open,No Smile,Up
+2026-12-13 11:46:12,Face Detected,Eyes Open,5,Mouth Open,No Smile,Up
+2026-12-13 11:46:13,Face Detected,Eyes Closed,6,Mouth Open,No Smile,Up
+2026-12-13 11:46:13,Face Detected,Eyes Open,6,Mouth Open,No Smile,Up
+2026-12-13 11:46:14,Face Detected,Eyes Closed,7,Mouth Open,No Smile,Up
+2026-12-13 11:46:14,Face Detected,Eyes Open,7,Mouth Open,No Smile,Up
+2026-12-13 11:46:14,Face Detected,Eyes Closed,8,Mouth Open,No Smile,Up
+2026-12-13 11:46:14,Face Detected,Eyes Closed,8,Mouth Closed,No Smile,Up
+2026-12-13 11:46:14,Face Detected,Eyes Open,8,Mouth Closed,No Smile,Up
+2026-12-13 11:46:14,Face Detected,Eyes Closed,9,Mouth Closed,No Smile,Up
+2026-12-13 11:46:14,Face Detected,Eyes Open,9,Mouth Closed,No Smile,Up
+2026-12-13 11:46:15,Face Detected,Eyes Open,9,Mouth Open,No Smile,Up
+2026-12-13 11:46:15,Face Detected,Eyes Open,9,Mouth Closed,No Smile,Up
+2026-12-13,11:55:17,Open,Closed,No Smile,Up
+2026-12-13,11:55:19,Open,Open,No Smile,Up
+2026-12-13,11:55:20,Open,Closed,No Smile,Up
+2026-12-13,11:55:21,Closed,Closed,No Smile,Up
+2026-12-13,11:55:21,Open,Closed,No Smile,Up
+2026-12-13,11:55:23,Open,Open,No Smile,Up
+2026-12-13,11:55:24,Closed,Open,No Smile,Up
+2026-12-13,11:55:24,Open,Open,No Smile,Up
+2026-12-13,11:55:27,Open,Closed,No Smile,Up
+2026-12-13,11:55:28,Closed,Closed,No Smile,Up
+2026-12-13,11:55:28,Open,Closed,No Smile,Up
+2026-12-13,12:06:09,Open,Open,No Smile,Up
+2026-12-13,12:06:09,Open,Closed,No Smile,Up
+2026-12-13,12:06:12,Closed,Closed,No Smile,Up
+2026-12-13,12:06:12,Open,Closed,No Smile,Up
+2026-12-13,12:06:13,Closed,Closed,No Smile,Up
+2026-12-13,12:06:13,Open,Closed,No Smile,Up
+2026-12-13,12:06:47,Open,Closed,No Smile,Up
+2026-12-13,12:06:48,Open,Open,No Smile,Up
+2026-12-13,12:06:48,Open,Closed,No Smile,Up
+2026-12-13,12:06:48,Open,Open,No Smile,Up
+2026-12-13,12:06:49,Open,Closed,No Smile,Up
+2026-12-13,12:06:50,Open,Open,No Smile,Up
+2026-12-13,12:06:50,Open,Closed,No Smile,Up
+2026-12-13,12:06:50,Open,Open,No Smile,Up
+2026-12-13,12:06:50,Closed,Open,No Smile,Up
+2026-12-13,12:06:50,Closed,Closed,No Smile,Up
+2026-12-13,12:06:51,Open,Closed,No Smile,Up
+2026-12-13,12:06:51,Closed,Closed,No Smile,Up
+2026-12-13,12:06:51,Open,Closed,No Smile,Up
+2026-12-13,12:06:51,Closed,Closed,No Smile,Up
+2026-12-13,12:06:51,Open,Closed,No Smile,Up
+2026-12-13,12:06:51,Closed,Closed,No Smile,Up
+2026-12-13,12:06:52,Open,Closed,No Smile,Up
+2026-12-13,12:06:52,Closed,Closed,No Smile,Up
+2026-12-13,12:06:52,Open,Closed,No Smile,Up
+2026-12-13,12:06:52,Closed,Closed,No Smile,Up
+2026-12-13,12:06:52,Open,Closed,No Smile,Up
+2026-12-13,12:06:53,Closed,Closed,No Smile,Up
+2026-12-13,12:06:53,Open,Closed,No Smile,Up
+2026-12-13,12:06:53,Closed,Closed,No Smile,Up
+2026-12-13,12:06:53,Open,Closed,No Smile,Up
+2026-12-13,12:06:53,Closed,Closed,No Smile,Up
+2026-12-13,12:06:53,Open,Closed,No Smile,Up
+2026-12-13,12:06:54,Open,Open,No Smile,Up
+2026-12-13,12:06:59,Open,Closed,No Smile,Up
+2026-12-13,12:07:00,Open,Open,No Smile,Up
+2026-12-13,12:07:03,Open,Closed,No Smile,Up
+2026-12-13,12:07:03,Closed,Closed,No Smile,Up
+2026-12-13,12:07:03,Open,Closed,No Smile,Up
+2026-12-13,12:07:05,Closed,Closed,No Smile,Up
+2026-12-13,12:07:05,Open,Closed,No Smile,Up
+2026-12-13,12:07:06,Open,Closed,No Smile,Center
+2026-12-13,12:07:06,Open,Closed,No Smile,Up
+2026-12-13,12:07:06,Open,Closed,No Smile,Center
+2026-12-13,12:07:06,Open,Closed,No Smile,Up
+2026-12-13,12:07:07,Open,Open,No Smile,Up
+2026-12-13,12:07:07,Open,Closed,No Smile,Up
